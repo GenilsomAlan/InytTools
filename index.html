@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inyttools</title>
+    <link rel="shortcut icon" href="./images/icon.svg">
+    
+    <!-- Scripts e Estilos -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Configuração Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: 'red-500',
+                        secondary: 'yellow-500'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="fundo-branco">
+    <custom-header></custom-header>
+    
+    <main class="conteudo-principal">
+        <section class="secao-ferramentas">
+            <div class="container">
+                <h1 class="titulo-principal">Ferramentas</h1>
+                
+                <!-- Matemática -->
+                <div class="grupo-ferramentas">
+                    <h2 class="titulo-secao">Matemática</h2>
+                    <div class="grade-cards">
+                        <div class="card card-vermelho">
+                            <i data-feather="calculator" class="icon"></i>
+                            <h3 class="titulo-card">Calculadora</h3>
+                            <p class="descricao-card">Calculadora básica com operações matemáticas</p>
+                            <a href="/calculator.html" class="botao botao-vermelho">Acessar</a>
+                        </div>
+                        <div class="card card-vermelho">
+                            <i data-feather="ruler" class="icon"></i>
+                            <h3 class="titulo-card">Conversor de Unidades</h3>
+                            <p class="descricao-card">Converta entre diferentes unidades de medida</p>
+                            <a href="/unit-converter.html" class="botao botao-vermelho">Acessar</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produtividade -->
+                <div class="grupo-ferramentas">
+                    <h2 class="titulo-secao">Produtividade</h2>
+                    <div class="grade-cards">
+                        <div class="card card-amarelo">
+                            <i data-feather="check-circle" class="icon"></i>
+                            <h3 class="titulo-card">Gerenciador de Tarefas</h3>
+                            <p class="descricao-card">Organize suas tarefas diárias</p>
+                            <a href="/task-manager.html" class="botao botao-amarelo">Acessar</a>
+                        </div>
+                        <div class="card card-amarelo">
+                            <i data-feather="clock" class="icon"></i>
+                            <h3 class="titulo-card">Pomodoro Timer</h3>
+                            <p class="descricao-card">Técnica Pomodoro para produtividade</p>
+                            <a href="/pomodoro.html" class="botao botao-amarelo">Acessar</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desenvolvedores -->
+                <div class="grupo-ferramentas">
+                    <h2 class="titulo-secao">Desenvolvedores</h2>
+                    <div class="grade-cards grade-3-colunas">
+                        <div class="card card-azul">
+                            <i data-feather="code" class="icon"></i>
+                            <h3 class="titulo-card">Editor de Código</h3>
+                            <p class="descricao-card">Editor online com realce de sintaxe</p>
+                            <a href="/code-editor.html" class="botao botao-azul">Acessar</a>
+                        </div>
+                        <div class="card card-azul">
+                            <i data-feather="terminal" class="icon"></i>
+                            <h3 class="titulo-card">API Tester</h3>
+                            <p class="descricao-card">Teste requisições HTTP</p>
+                            <a href="/api-tester.html" class="botao botao-azul">Acessar</a>
+                        </div>
+                        <div class="card card-azul">
+                            <i data-feather="file-text" class="icon"></i>
+                            <h3 class="titulo-card">JSON Formatter</h3>
+                            <p class="descricao-card">Formate e valide JSON</p>
+                            <a href="/json-formatter.html" class="botao botao-azul">Acessar</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Notas Fiscais -->
+                <div class="grupo-ferramentas">
+                    <h2 class="titulo-secao">Notas Fiscais</h2>
+                    <div class="grade-cards">
+                        <div class="card card-verde">
+                            <i data-feather="file-text" class="icon"></i>
+                            <h3 class="titulo-card">Gerador de NF-e</h3>
+                            <p class="descricao-card">Gere notas fiscais eletrônicas</p>
+                            <a href="/nfe-generator.html" class="botao botao-verde">Acessar</a>
+                        </div>
+                        <div class="card card-verde">
+                            <i data-feather="dollar-sign" class="icon"></i>
+                            <h3 class="titulo-card">Calculadora de Impostos</h3>
+                            <p class="descricao-card">Calcule impostos sobre produtos</p>
+                            <a href="/tax-calculator.html" class="botao botao-verde">Acessar</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Utilitários -->
+                <div class="grupo-ferramentas">
+                    <h2 class="titulo-secao">Utilitários</h2>
+                    <div class="grade-cards grade-3-colunas">
+                        <div class="card card-roxo">
+                            <i data-feather="lock" class="icon"></i>
+                            <h3 class="titulo-card">Gerador de Senhas</h3>
+                            <p class="descricao-card">Crie senhas seguras</p>
+                            <a href="/password-generator.html" class="botao botao-roxo">Acessar</a>
+                        </div>
+                        <div class="card card-roxo">
+                            <i data-feather="dollar-sign" class="icon"></i>
+                            <h3 class="titulo-card">Conversor de Moedas</h3>
+                            <p class="descricao-card">Conversão em tempo real</p>
+                            <a href="/currency-converter.html" class="botao botao-roxo">Acessar</a>
+                        </div>
+                        <div class="card card-roxo">
+                            <i data-feather="activity" class="icon"></i>
+                            <h3 class="titulo-card">Calculadora de IMC</h3>
+                            <p class="descricao-card">Calcule seu índice de massa corporal</p>
+                            <a href="/bmi-calculator.html" class="botao botao-roxo">Acessar</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Aleatórios -->
+                <div class="grupo-ferramentas">
+                    <h2 class="titulo-secao">Aleatórios</h2>
+                    <div class="grade-cards">
+                        <div class="card card-rosa">
+                            <i data-feather="users" class="icon"></i>
+                            <h3 class="titulo-card">Gerador de Nomes</h3>
+                            <p class="descricao-card">Gere nomes aleatórios</p>
+                            <a href="/name-generator.html" class="botao botao-rosa">Acessar</a>
+                        </div>
+                        <div class="card card-rosa">
+                            <i data-feather="x" class="icon"></i>
+                            <h3 class="titulo-card">Jogo da Velha</h3>
+                            <p class="descricao-card">Jogue contra o computador</p>
+                            <a href="/tic-tac-toe.html" class="botao botao-rosa">Acessar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <custom-footer></custom-footer>
+
+    <!-- Scripts -->
+    <script src="components/header.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>feather.replace();</script>
+</body>
+</html>
