@@ -24,7 +24,7 @@ class CustomHeader extends HTMLElement {
                     font-size: 1.5rem;
                     font-weight: 700;
                     color: rgb(239, 68, 68);
-text-decoration: none;
+                    text-decoration: none;
                 }
                 
                 .nav-links {
@@ -41,7 +41,7 @@ text-decoration: none;
                 
                 .nav-link:hover {
                     color: rgb(239, 68, 68);
-}
+                }
                 
                 @media (max-width: 768px) {
                     .header-container {
@@ -57,12 +57,12 @@ text-decoration: none;
             <header>
                 <div class="header-container">
                     <a href="/" class="logo">Inyttools</a>
-<nav class="nav-links">
+                    <nav class="nav-links">
                         <a href="/" class="nav-link">Home</a>
                         <a href="./whatim.html" class="nav-link">About</a>
                         <a href="./tools.html" class="nav-link">Ferramentas</a>
                         <a href="#" class="nav-link">Contact</a>
-</nav>
+                    </nav>
                 </div>
             </header>
         `;

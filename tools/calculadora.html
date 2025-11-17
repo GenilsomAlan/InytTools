@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inyttools - Calculadora</title>
+    <link rel="shortcut icon" href="./images/icon.svg">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/style-calc.css">    
+    
+    <!-- Configuração Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: 'red-500',
+                        secondary: 'yellow-500'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="fundo-branco">
+    <custom-header></custom-header>
+    <main class="main-calc">
+        <div>
+            <div class="calc">
+                <div class="calc-screen" id="calc-screen"></div>
+                <div class="buttons">
+                    <div class="line">
+                        <button class="operador" id="del">Del</button>
+                        <button class="operador" id="clear">C</button>
+                        <button class="operador" id="mult">X</button>
+                        <button class="operador" id="division">/</button>
+                    </div>
+                    <div class="line">
+                        <button class="number">7</button>
+                        <button class="number">8</button>
+                        <button class="number">9</button>
+                        <button class="operador">+</button>
+                    </div>
+                    <div class="line">
+                        <button class="number">4</button>
+                        <button class="number">5</button>
+                        <button class="number">6</button>
+                        <button class="operador">-</button>
+                    </div>
+                    <div class="line">
+                        <button class="number">1</button>
+                        <button class="number">2</button>
+                        <button class="number">3</button>
+                        <button class="operador">%</button>
+                    </div>
+                    <div class="line">
+                        <button class="number">0</button>
+                        <button class="operador" id="equal">=</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <custom-footer></custom-footer>
+    <!-- Scripts -->
+    <script src="../components/header.js"></script>
+    <script src="../components/footer.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

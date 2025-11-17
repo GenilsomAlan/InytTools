@@ -22,14 +22,14 @@ class CustomFooter extends HTMLElement {
                 }
                 
                 .footer-link {
-                    color: rgb(234, 179, 8);
-text-decoration: none;
+                    color: #ec4899;
+                    text-decoration: none;
                     transition: color 0.2s;
                 }
                 
                 .footer-link:hover {
-                    color: rgb(245, 158, 11);
-}
+                    color: #ec4899;
+                }
                 
                 .social-links {
                     display: flex;
@@ -45,7 +45,7 @@ text-decoration: none;
                 
                 .social-link:hover {
                     color: rgb(239, 68, 68);
-}
+                }
             </style>
             
             <footer>
